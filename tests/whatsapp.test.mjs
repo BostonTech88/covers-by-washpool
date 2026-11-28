@@ -70,7 +70,6 @@ test("click analytics never claim a received lead, send contact data or trigger 
   globalThis.window = {
     gtag: (...a) => calls.push(a),
     fbq: (...a) => calls.push(a),
-    gtag_report_conversion: () => assert.fail("No verified conversion"),
   };
   try {
     analytics.trackWhatsAppClick("seguridad", "cta_seguridad");

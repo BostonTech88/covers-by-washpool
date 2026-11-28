@@ -40,20 +40,7 @@ export default function RootLayout({
   gtag('js', new Date());
   gtag('config', 'AW-18207597682');
 
-  function gtag_report_conversion(url) {
-    var callback = function () {
-      if (typeof(url) != 'undefined') {
-        window.location = url;
-      }
-    };
-    gtag('event', 'conversion', {
-      'send_to': 'AW-18207597682/08rECP3y5rccEPLIh-pD',
-      'value': 1.0,
-      'currency': 'MXN',
-      'event_callback': callback
-    });
-    return false;
-  }
+
 `,
           }}
         />

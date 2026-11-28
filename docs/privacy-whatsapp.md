@@ -82,3 +82,9 @@ Los scripts de terceros ejecutan código con acceso al documento; quitar PII del
 - [GA4: medición mejorada](https://support.google.com/analytics/answer/9216061?hl=en)
 - [Configuración de la etiqueta de Google](https://support.google.com/analytics/answer/12131703?hl=en)
 - [Meta Pixel: configuración avanzada](https://developers.facebook.com/documentation/meta-pixel/advanced)
+
+## Limpieza posterior: conversión global antigua
+
+Se buscaron todas las referencias a `gtag_report_conversion` y a su etiqueta de conversión en los archivos del proyecto, excluyendo dependencias, compilados y metadatos Git. No había llamadas activas: únicamente su definición en `app/layout.tsx`, declaración en `lib/analytics.ts` y un mock en `tests/whatsapp.test.mjs`.
+
+Se retiraron esos tres elementos y el fragmento que emitía `conversion` con valor 1 MXN. Permanecen intactas las configuraciones generales de GA4/Google Ads, Meta y los eventos `quote_start`, `quote_price_shown` y `whatsapp_click`. La búsqueda posterior no encontró referencias en código ni pruebas. Build, TypeScript y las 9 pruebas pasaron. Esta limpieza no cierra por sí sola la validación externa pendiente de B2.
