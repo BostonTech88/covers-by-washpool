@@ -42,9 +42,14 @@ export function trackWhatsAppClick(
   source: string,
 ) {
   if (typeof window === "undefined") return;
+  const allowedSources = ["hero", "footer", "process", "calculator_help",
+    "calculadora_cotizacion", "safety_direct", "final_cta", "cta_seguridad"];
+  if (!allowedSources.includes(source) ||
+      !["termica", "seguridad", "general"].includes(productType)) return;
   // Analytics failures must not interrupt the contact flow. No form data is sent.
   try {
     window.gtag?.("event", "whatsapp_click", {
+      send_to: "G-LT5KHNV64F",
       product_type: productType,
       source,
     });

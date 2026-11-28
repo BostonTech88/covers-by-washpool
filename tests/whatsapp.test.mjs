@@ -78,7 +78,7 @@ test("click analytics never claim a received lead, send contact data or trigger 
       [
         "event",
         "whatsapp_click",
-        { product_type: "seguridad", source: "cta_seguridad" },
+        { send_to: "G-LT5KHNV64F", product_type: "seguridad", source: "cta_seguridad" },
       ],
       [
         "trackCustom",
@@ -161,4 +161,26 @@ test("invalid or overflowing measurements never produce a quote", () => {
     calcArea("rectangular", { largo: "1e200", ancho: "1e200" }),
     null,
   );
+});
+
+
+test("untrusted click labels cannot export customer data", () => {
+  globalThis.window = { gtag: () => assert.fail("PII"), fbq: () => assert.fail("PII") };
+  try {
+    analytics.trackWhatsAppClick("seguridad", "Nombre: Ficticio");
+    analytics.trackWhatsAppClick("5550008844", "footer");
+  } finally { delete globalThis.window; }
+});
+
+test("WhatsApp DOM destinations never embed messages and Meta auto configuration is disabled", () => {
+  const link = source("../components/WhatsAppLink.tsx");
+  assert.match(link, /href=\{buildWhatsAppUrl\(\)\}/);
+  assert.doesNotMatch(link, /href=\{buildWhatsAppUrl\(message\)/);
+  assert.match(link, /window.open\(buildWhatsAppUrl\(message\), "_blank", "noopener,noreferrer"\)/);
+  assert.match(link, /onAuxClick=\{open\}/);
+  const form = source("../components/SecurityQuoteForm.tsx");
+  assert.match(form, /<WhatsAppLink/);
+  assert.doesNotMatch(form, /href=|data-.*message/);
+  const layout = source("../app/layout.tsx");
+  assert.ok(layout.indexOf("fbq('set', 'autoConfig', false") < layout.indexOf("fbq('init'"));
 });

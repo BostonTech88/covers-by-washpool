@@ -1,5 +1,5 @@
 "use client";
-import type { ReactNode } from "react";
+import type { ReactNode, MouseEvent } from "react";
 import { buildWhatsAppUrl } from "@/lib/whatsapp";
 import { trackWhatsAppClick } from "@/lib/analytics";
 
@@ -16,13 +16,21 @@ export default function WhatsAppLink({
   className?: string;
   product?: "termica" | "seguridad" | "general";
 }) {
+  function open(event: MouseEvent<HTMLAnchorElement>) {
+    if (event.type === "auxclick" && event.button !== 1) return;
+    event.preventDefault();
+    // Keep customer data out of DOM URLs read by automatic click tracking.
+    window.open(buildWhatsAppUrl(message), "_blank", "noopener,noreferrer");
+    trackWhatsAppClick(product, source);
+  }
   return (
     <a
-      href={buildWhatsAppUrl(message)}
+      href={buildWhatsAppUrl()}
       target="_blank"
       rel="noopener noreferrer"
       className={className}
-      onClick={() => trackWhatsAppClick(product, source)}
+      onClick={open}
+      onAuxClick={open}
     >
       {children}
     </a>

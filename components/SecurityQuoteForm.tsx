@@ -1,13 +1,13 @@
 "use client";
 
 import { useState, type FormEvent } from "react";
-import { trackWhatsAppClick } from "@/lib/analytics";
+import WhatsAppLink from "./WhatsAppLink";
 import {
   buildSecurityQuoteMessage,
   type SecurityQuote,
 } from "@/lib/whatsapp-quote";
 
-import { buildWhatsAppUrl, WHATSAPP_DISPLAY } from "@/lib/whatsapp";
+import { WHATSAPP_DISPLAY } from "@/lib/whatsapp";
 
 const inputClass =
   "w-full border border-navy/20 rounded-sm px-4 py-3 text-sm focus:outline-none focus:border-navy";
@@ -146,15 +146,14 @@ export default function SecurityQuoteForm() {
               className={`${inputClass} mt-2`}
             />
           </label>
-          <a
-            href={buildWhatsAppUrl(message)}
-            target="_blank"
-            rel="noopener noreferrer"
-            onClick={() => trackWhatsAppClick("seguridad", "cta_seguridad")}
+          <WhatsAppLink
+            message={message}
+            product="seguridad"
+            source="cta_seguridad"
             className="bg-navy text-white font-semibold text-sm tracking-widest uppercase py-4 px-8 hover:bg-teal transition-colors text-center"
           >
             Abrir WhatsApp →
-          </a>
+          </WhatsAppLink>
           <button
             type="button"
             onClick={copyMessage}
