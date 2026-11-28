@@ -1,3 +1,5 @@
+> Actualización de revisión visual del 28 de noviembre: se retiraron ambos widgets, se neutralizó la cobertura de entrega y se ajustó la legibilidad/precio. Las menciones previas a widgets conservados en este documento describen la versión inicial y quedan sustituidas por [correcciones de revisión](visual-corrections.md).
+
 # Covers 2.0 — guía de revisión
 
 Fecha: 27 de noviembre de 2026. Rama: `codex/covers-2-sales-redesign`.

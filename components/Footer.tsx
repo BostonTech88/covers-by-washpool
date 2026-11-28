@@ -21,9 +21,7 @@ export default function Footer() {
               hechas a la medida de tu alberca.
             </p>
             <p className="small">
-              Querétaro y alrededores.
-              <br />
-              Atendemos pedidos en México.
+              Consulta disponibilidad y costo de entrega por WhatsApp.
             </p>
           </div>
           <nav aria-label="Explorar">

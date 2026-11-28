@@ -407,22 +407,15 @@ p {
   color: var(--muted);
   font-size: 15px;
 }
-.rate {
-  display: flex;
-  gap: 18px;
-  align-items: center;
-  padding-block: 14px 25px;
-  margin-bottom: 20px;
+.calculator-intro > .rate {
+  font-size: 14px;
+  padding-block: 8px 16px;
+  margin-bottom: 16px;
   border-bottom: 1px solid #d3e1df;
 }
 .rate strong {
-  font-size: 48px;
-  letter-spacing: -0.05em;
-  line-height: 1;
-}
-.rate span {
-  color: var(--muted);
-  font-size: 12px;
+  font-size: inherit;
+  letter-spacing: normal;
 }
 .calculator-card {
   padding: 34px;
@@ -865,26 +858,6 @@ p {
   font-size: 11px;
   color: #afc1ce;
 }
-.floating-whatsapp {
-  position: fixed;
-  bottom: max(20px, env(safe-area-inset-bottom));
-  left: 20px;
-  z-index: 25;
-  width: 52px;
-  height: 52px;
-  border-radius: 50%;
-  background: #087d54;
-  display: grid;
-  place-items: center;
-  box-shadow: 0 5px 18px #102b4330;
-  border: 2px solid #ffffff;
-}
-.floating-whatsapp:hover {
-  background: #056341;
-}
-.floating-whatsapp[hidden] {
-  display: none;
-}
 @media (min-width: 768px) {
   .mobile-nav {
     display: none !important;
@@ -1066,14 +1039,6 @@ p {
   .calculator-intro > p {
     margin-bottom: 16px;
   }
-  .rate {
-    padding-top: 4px;
-    padding-bottom: 18px;
-    margin-bottom: 16px;
-  }
-  .rate strong {
-    font-size: 38px;
-  }
   .calculator-card {
     padding: 22px 18px;
     border-radius: 12px;
@@ -1226,13 +1191,47 @@ p {
   .footer-bottom {
     flex-direction: column;
     gap: 5px;
-    padding-bottom: 85px;
+    padding-bottom: 28px;
   }
-  .floating-whatsapp {
-    bottom: max(16px, env(safe-area-inset-bottom));
-    left: 12px;
-    width: 48px;
-    height: 48px;
+}
+@media (max-width: 767px) {
+  .section {
+    padding-block: 40px;
+  }
+  .hero-note,
+  .photo-caption div > span,
+  .gallery-grid figcaption,
+  .shape-button,
+  .dialog-bar p,
+  .footer-bottom {
+    font-size: 12px;
+  }
+  .photo-tag {
+    font-size: 10px;
+  }
+  .feature-grid p,
+  .benefit-list li,
+  .process-note,
+  .gallery-heading > p,
+  .faq-list details > p,
+  .footer-grid p,
+  .footer-whatsapp {
+    font-size: 14px;
+  }
+  .fine-print {
+    font-size: 13px;
+    line-height: 1.6;
+    color: #475969;
+  }
+  .hero-note,
+  .gallery-grid figcaption {
+    color: #475969;
+  }
+  .price {
+    font-size: 42px;
+  }
+  .dimensions-grid input {
+    font-size: 16px;
   }
 }
 @media (max-width: 370px) {

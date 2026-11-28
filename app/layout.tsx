@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: "Covers by Washpool",
   description:
-    "Cubiertas térmicas a medida para albercas en todo México. Reduce la evaporación, conserva el calor y protege tu inversión. Envío a toda la República.",
+    "Cubiertas térmicas a medida para albercas. Reduce la evaporación y conserva el calor. Consulta disponibilidad y costo de entrega por WhatsApp.",
 };
 
 export default function RootLayout({
@@ -85,11 +85,7 @@ export default function RootLayout({
           />
         </noscript>
       </head>
-      <body>
-        {children}
-        {/* Visito Webchat */}
-        <script async src="https://chat.visitoai.com/widget/webchat.js" data-tenant-slug="coversbywashpool" />
-      </body>
+      <body>{children}</body>
     </html>
   );
 }

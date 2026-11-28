@@ -26,7 +26,7 @@ export default function Hero() {
           <div className="hero-note">
             <span aria-hidden="true">✓</span> A tu medida{" "}
             <span aria-hidden="true">·</span> Atención directa{" "}
-            <span aria-hidden="true">·</span> Envíos en México
+            <span aria-hidden="true">·</span> Cotización personalizada
           </div>
         </div>
         <div className="hero-photo">

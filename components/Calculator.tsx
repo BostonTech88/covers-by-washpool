@@ -67,14 +67,9 @@ export default function Calculator() {
             Elige la forma de tu alberca e ingresa sus medidas. Obtén un
             estimado y resuelve los detalles por WhatsApp.
           </p>
-          <div className="rate">
-            <strong>${PRICE_PER_M2}</strong>
-            <span>
-              MXN por m²
-              <br />
-              Precio base de cubierta térmica
-            </span>
-          </div>
+          <p className="rate">
+            Base de cálculo: <strong>${PRICE_PER_M2} MXN/m²</strong>.
+          </p>
           <p className="small muted">
             Mide el largo y ancho de pared a pared, por debajo del borde. Para
             una forma de L, mide dos rectángulos sin superponerlos.
@@ -178,8 +173,8 @@ export default function Calculator() {
                 </>
               )}
               <p className="small">
-                Confirmaremos las medidas, los detalles y el total final con
-                envío por WhatsApp.
+                Confirmaremos las medidas, el precio final y la disponibilidad y
+                costo de entrega por WhatsApp.
               </p>
               <WhatsAppLink
                 source="calculadora_cotizacion"

@@ -10,11 +10,10 @@ import FAQ from "@/components/FAQ";
 import CTA from "@/components/CTA";
 import SafetyCover from "@/components/SafetyCover";
 import Footer from "@/components/Footer";
-import WhatsAppButton from "@/components/WhatsAppButton";
 
 const title = "Cubiertas térmicas para albercas a medida | Covers by Washpool";
 const description =
-  "Cubiertas térmicas hechas a la medida de tu alberca. Calcula tu precio estimado y cotiza por WhatsApp. Atención en Querétaro y pedidos en México.";
+  "Cubiertas térmicas hechas a la medida de tu alberca. Calcula tu precio estimado y cotiza por WhatsApp. Consulta disponibilidad y costo de entrega por WhatsApp.";
 export const metadata: Metadata = {
   title,
   description,
@@ -93,7 +92,6 @@ export default function Home() {
         <SafetyCover />
       </main>
       <Footer />
-      <WhatsAppButton />
     </>
   );
 }

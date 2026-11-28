@@ -93,13 +93,13 @@ test("click analytics never claim a received lead, send contact data or trigger 
       throw new Error("blocked analytics");
     };
     assert.doesNotThrow(() =>
-      analytics.trackWhatsAppClick("general", "floating_button"),
+      analytics.trackWhatsAppClick("general", "footer"),
     );
   } finally {
     delete globalThis.window;
   }
   assert.doesNotThrow(() =>
-    analytics.trackWhatsAppClick("general", "floating_button"),
+    analytics.trackWhatsAppClick("general", "footer"),
   );
 });
 

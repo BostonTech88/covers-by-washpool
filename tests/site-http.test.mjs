@@ -57,9 +57,14 @@ test("production HTML, SEO, internal links, images and retired email endpoint", 
     assert.ok(
       html.includes("El precio base es de $121 MXN por metro cuadrado."),
     );
+    assert.ok(!html.includes("chat.visitoai.com"), "Visito widget removed");
     assert.ok(
-      html.includes("chat.visitoai.com/widget/webchat.js"),
-      "Existing widget retained",
+      !html.includes("floating-whatsapp"),
+      "Own floating button removed",
+    );
+    assert.doesNotMatch(
+      html,
+      /Envíos en México|Envío a toda la República|Atendemos pedidos en México|otras partes de México/,
     );
     for (const [, id] of html.matchAll(/href="#([^"]+)"/g))
       assert.ok(html.includes(`id="${id}"`), `Anchor ${id} exists`);

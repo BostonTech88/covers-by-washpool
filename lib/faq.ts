@@ -17,7 +17,7 @@ export const questions = [
   ],
   [
     "¿Cómo puedo comprar mi cubierta?",
-    "Puedes calcular un precio estimado o escribirnos directamente por WhatsApp. Ahí confirmamos medidas, detalles, envío y opciones de pago antes de finalizar tu pedido. Atendemos Querétaro y alrededores, así como clientes de otras partes de México.",
+    "Puedes calcular un precio estimado o escribirnos directamente por WhatsApp. Ahí confirmamos medidas, detalles, envío y opciones de pago antes de finalizar tu pedido. La disponibilidad y el costo de entrega se confirman por WhatsApp.",
   ],
   [
     "¿Cómo se coloca y se retira?",
