@@ -79,18 +79,11 @@ test("click analytics never claim a received lead, send contact data or trigger 
         "whatsapp_click",
         { send_to: "G-LT5KHNV64F", product_type: "seguridad", source: "cta_seguridad" },
       ],
-      [
-        "trackCustom",
-        "WhatsAppClick",
-        { content_category: "seguridad", content_name: "cta_seguridad" },
-      ],
     ]);
     window.gtag = () => {
       throw new Error("blocked analytics");
     };
-    window.fbq = () => {
-      throw new Error("blocked analytics");
-    };
+    window.fbq = () => assert.fail("Meta must remain paused");
     assert.doesNotThrow(() =>
       analytics.trackWhatsAppClick("general", "footer"),
     );
@@ -171,7 +164,7 @@ test("untrusted click labels cannot export customer data", () => {
   } finally { delete globalThis.window; }
 });
 
-test("WhatsApp DOM destinations never embed messages and Meta auto configuration is disabled", () => {
+test("WhatsApp DOM destinations never embed messages and Meta is absent while paused", () => {
   const link = source("../components/WhatsAppLink.tsx");
   assert.match(link, /href=\{buildWhatsAppUrl\(\)\}/);
   assert.doesNotMatch(link, /href=\{buildWhatsAppUrl\(message\)/);
@@ -181,5 +174,6 @@ test("WhatsApp DOM destinations never embed messages and Meta auto configuration
   assert.match(form, /<WhatsAppLink/);
   assert.doesNotMatch(form, /href=|data-.*message/);
   const layout = source("../app/layout.tsx");
-  assert.ok(layout.indexOf("fbq('set', 'autoConfig', false") < layout.indexOf("fbq('init'"));
+  assert.doesNotMatch(layout, /facebook|fbq|<noscript/);
+  assert.doesNotMatch(source("../lib/analytics.ts"), /window\.fbq/);
 });

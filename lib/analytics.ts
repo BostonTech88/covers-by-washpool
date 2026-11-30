@@ -1,7 +1,6 @@
 declare global {
   interface Window {
-    gtag?: (...args: any[]) => void;
-    fbq?: (...args: any[]) => void;
+    gtag?: (...args: unknown[]) => void;
   }
 }
 
@@ -51,14 +50,6 @@ export function trackWhatsAppClick(
       send_to: "G-LT5KHNV64F",
       product_type: productType,
       source,
-    });
-  } catch {
-    /* The link still works. */
-  }
-  try {
-    window.fbq?.("trackCustom", "WhatsAppClick", {
-      content_category: productType,
-      content_name: source,
     });
   } catch {
     /* The link still works. */

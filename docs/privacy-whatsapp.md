@@ -1,5 +1,8 @@
 # B2 — Privacidad de cotizaciones por WhatsApp
 
+> Actualización 29/11/2026: Meta está pausado y no se carga ni recibe eventos en esta versión. Véase [preparación técnica final](technical-readiness.md). Los resultados y pendientes de Meta descritos abajo corresponden al estado anterior a la pausa.
+
+
 Fecha: 28 de noviembre de 2026. Rama: `codex/covers-2-sales-redesign`. PR #4.
 
 ## Estado

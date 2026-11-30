@@ -35,6 +35,7 @@ export default function Hero() {
             alt="Cubierta térmica azul sobre una alberca rectangular bajo una pérgola"
             fill
             priority
+            fetchPriority="high"
             sizes="(max-width: 767px) 100vw, 52vw"
           />
           <div className="photo-caption">

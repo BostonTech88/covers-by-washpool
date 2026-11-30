@@ -32,7 +32,22 @@ test("production HTML, SEO, internal links, images and retired email endpoint", 
     assert.ok(ready, "Local production server started");
     const res = await fetch(base);
     assert.equal(res.status, 200);
+    assert.match(res.headers.get("cache-control"), /max-age=0/);
+    assert.match(res.headers.get("cache-control"), /must-revalidate/);
     const html = await res.text();
+    assert.doesNotMatch(html, /connect\.facebook|facebook\.com\/tr|fbevents/);
+    const staticPaths = [...new Set([...html.matchAll(/(?:src|href)="([^" ]*\/_next\/static\/[^" ]+)"/g)].map(m => m[1]))];
+    assert.ok(staticPaths.some(p => p.endsWith(".js")));
+    assert.ok(staticPaths.some(p => p.endsWith(".css")));
+    for (const path of staticPaths) {
+      const asset = await fetch(base + path);
+      assert.equal(asset.status, 200);
+      assert.match(asset.headers.get("cache-control"), /max-age=31536000/);
+      assert.match(asset.headers.get("cache-control"), /immutable/);
+      assert.doesNotMatch(asset.headers.get("cache-control"), /no-store/);
+    }
+    const retired = await fetch(base + "/api/quote");
+    assert.match(retired.headers.get("cache-control"), /no-store/);
     assert.equal((html.match(/<h1(?:\s|>)/g) || []).length, 1);
     assert.match(html, /<html lang="es-MX"/);
     assert.match(
