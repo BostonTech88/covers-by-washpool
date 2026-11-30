@@ -3,33 +3,65 @@ import assert from "node:assert/strict";
 import { spawn } from "node:child_process";
 import { once } from "node:events";
 import { readFileSync } from "node:fs";
+import { fileURLToPath } from "node:url";
 
-test("production HTML, SEO, internal links, images and retired email endpoint", async () => {
-  const child = spawn(
-    process.execPath,
-    [
-      "node_modules/next/dist/bin/next",
-      "start",
-      "-H",
-      "127.0.0.1",
-      "-p",
-      "3135",
-    ],
-    { stdio: "ignore" },
-  );
-  const base = "http://127.0.0.1:3135";
+const project = fileURLToPath(new URL("../", import.meta.url));
+const cli = fileURLToPath(new URL("../node_modules/next/dist/bin/next", import.meta.url));
+
+// Always build current sources: direct node --test also cannot reuse a stale build.
+async function buildCurrentSources() {
+  const child = spawn(process.execPath, [cli, "build"], { cwd: project });
+  let output = "";
+  for (const stream of [child.stdout, child.stderr])
+    stream.on("data", data => { output = (output + data).slice(-16000); });
+  const timer = setTimeout(() => child.kill("SIGKILL"), 120000);
   try {
-    let ready = false;
-    for (let i = 0; i < 100; i++) {
-      try {
-        await fetch(base);
-        ready = true;
-        break;
-      } catch {
-        await new Promise((r) => setTimeout(r, 100));
-      }
+    const [code] = await once(child, "exit");
+    assert.equal(code, 0, `Fresh build failed or timed out:\n${output}`);
+  } finally { clearTimeout(timer); }
+}
+
+function waitForOwnServer(child) {
+  return new Promise((resolve, reject) => {
+    let output = "";
+    const finish = (error, base) => {
+      clearTimeout(timer);
+      child.off("error", onError);
+      child.off("exit", onExit);
+      if (error) reject(error); else resolve(base);
+    };
+    const onError = error => finish(new Error(`Server startup failed: ${error.message}\n${output}`));
+    const onExit = (code, signal) => finish(new Error(`Server exited during startup (${code}, ${signal}):\n${output}`));
+    const timer = setTimeout(() => finish(new Error(`Server startup timeout:\n${output}`)), 30000);
+    child.on("error", onError);
+    child.on("exit", onExit);
+    for (const stream of [child.stdout, child.stderr]) {
+      stream.on("data", data => {
+        output = (output + data).slice(-16000);
+        const address = output.match(/http:\/\/127\.0\.0\.1:(\d+)/);
+        if (address && Number(address[1]) > 0 && /Ready in/.test(output))
+          finish(null, address[0]);
+      });
     }
-    assert.ok(ready, "Local production server started");
+  });
+}
+
+test("production HTML, SEO, internal links, images and retired email endpoint", async (t) => {
+  await buildCurrentSources();
+  const buildId = readFileSync(new URL("../.next/BUILD_ID", import.meta.url), "utf8").trim();
+  // Port 0 is allocated by the OS to this child; never probe a preexisting server.
+  const child = spawn(process.execPath, [cli, "start", "-H", "127.0.0.1", "-p", "0"], {
+    cwd: project,
+    env: { ...process.env, FORCE_COLOR: "0" },
+  });
+  try {
+    const base = await waitForOwnServer(child);
+    assert.equal(child.exitCode, null);
+    t.diagnostic(`Own production server: ${base}; fresh build: ${buildId}`);
+    const manifestPath = `/_next/static/${buildId}/_buildManifest.js`;
+    const manifest = await fetch(base + manifestPath, { signal: AbortSignal.timeout(10000) });
+    assert.equal(manifest.status, 200, "Server must serve the fresh build ID");
+    assert.equal(await manifest.text(), readFileSync(new URL(`../.next/static/${buildId}/_buildManifest.js`, import.meta.url), "utf8"));
     const res = await fetch(base);
     assert.equal(res.status, 200);
     assert.match(res.headers.get("cache-control"), /max-age=0/);
@@ -113,6 +145,9 @@ test("production HTML, SEO, internal links, images and retired email endpoint", 
     }
   } finally {
     child.kill("SIGTERM");
-    if (child.exitCode === null) await once(child, "exit");
+    if (child.exitCode === null && child.signalCode === null) {
+      const timer = setTimeout(() => child.kill("SIGKILL"), 5000);
+      try { await once(child, "exit"); } finally { clearTimeout(timer); }
+    }
   }
 });

@@ -1,5 +1,8 @@
 > Actualización de revisión visual del 28 de noviembre: se retiraron ambos widgets, se neutralizó la cobertura de entrega y se ajustó la legibilidad/precio. Las menciones previas a widgets conservados en este documento describen la versión inicial y quedan sustituidas por [correcciones de revisión](visual-corrections.md).
 
+> DOCUMENTO HISTÓRICO: describe una etapa anterior, no la configuración vigente. Consultar [guía técnica actual](README.md). Meta está pausado; no hay widgets, Resend ni API de correo; Next.js es 15.5.29 y ESLint está configurado. Se conserva el texto como evidencia de esa etapa.
+
+
 # Cotizaciones y consultas exclusivamente por WhatsApp
 
 ## Auditoría y alcance

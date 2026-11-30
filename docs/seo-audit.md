@@ -1,5 +1,8 @@
 # Auditoría SEO técnica — 18 de noviembre de 2026
 
+> DOCUMENTO HISTÓRICO: describe una etapa anterior, no la configuración vigente. Consultar [guía técnica actual](README.md). Meta está pausado; no hay widgets, Resend ni API de correo; Next.js es 15.5.29 y ESLint está configurado. Se conserva el texto como evidencia de esa etapa.
+
+
 Base revisada: `6a411ce` (`BostonTech88/covers-by-washpool`).
 Versión instalada desde package-lock.json: Next.js 15.5.18.
 

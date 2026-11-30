@@ -1,5 +1,8 @@
 # Correcciones de revisión visual — 28 noviembre 2026
 
+> DOCUMENTO HISTÓRICO: describe una etapa anterior, no la configuración vigente. Consultar [guía técnica actual](README.md). Meta está pausado; no hay widgets, Resend ni API de correo; Next.js es 15.5.29 y ESLint está configurado. Se conserva el texto como evidencia de esa etapa.
+
+
 Aplicadas sobre `codex/covers-2-sales-redesign`, para actualizar el PR #4.
 Sin rediseño adicional ni cambio de arquitectura.
 

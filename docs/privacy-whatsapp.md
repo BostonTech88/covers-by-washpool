@@ -1,5 +1,8 @@
 # B2 — Privacidad de cotizaciones por WhatsApp
 
+> DOCUMENTO HISTÓRICO: describe una etapa anterior, no la configuración vigente. Consultar [guía técnica actual](README.md). Meta está pausado; no hay widgets, Resend ni API de correo; Next.js es 15.5.29 y ESLint está configurado. Se conserva el texto como evidencia de esa etapa.
+
+
 > Actualización 29/11/2026: Meta está pausado y no se carga ni recibe eventos en esta versión. Véase [preparación técnica final](technical-readiness.md). Los resultados y pendientes de Meta descritos abajo corresponden al estado anterior a la pausa.
 
 

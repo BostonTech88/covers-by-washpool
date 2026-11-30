@@ -1,5 +1,8 @@
 # Covers 2.0 — Preparación técnica final
 
+> DOCUMENTO HISTÓRICO: describe una etapa anterior, no la configuración vigente. Consultar [guía técnica actual](README.md). Meta está pausado; no hay widgets, Resend ni API de correo; Next.js es 15.5.29 y ESLint está configurado. Se conserva el texto como evidencia de esa etapa.
+
+
 29 de noviembre de 2026. Rama `codex/covers-2-sales-redesign`, PR #4.
 
 ## Decisión
