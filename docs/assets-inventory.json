@@ -1,0 +1,820 @@
+{
+  "base_commit": "37ce29760d81e751bbbf39e1c58357539c1448e7",
+  "backup": "covers-original-assets-37ce297.tar.gz",
+  "backup_sha256": "17c504426bd048ea5e0ce8be645471155f6d4a581c4af6e2ca936b204ea39246",
+  "verified_files": 68,
+  "entries": [
+    {
+      "path": "app/icon.png",
+      "bytes": 13489,
+      "sha256": "934b722192f6b027d2bc90b38e9882661d1407a2c7a54251d071edcd98313032",
+      "url": null,
+      "references": [],
+      "runtime_url_references": [],
+      "decision": "keep_current"
+    },
+    {
+      "path": "portada-facebook-v2.jpg",
+      "bytes": 363444,
+      "sha256": "1b72ef77bcc0e30dcc2239e37c321d1b97698f5686d376e2d506413f8acb0f09",
+      "url": null,
+      "references": [],
+      "runtime_url_references": [],
+      "decision": "remove_backed_up_nonpublic_unreferenced"
+    },
+    {
+      "path": "portada-facebook-v3.jpg",
+      "bytes": 324757,
+      "sha256": "36176cb2aa77e71193f21aec824d2e21a2a73682163cd6d5061f10b464fcafb8",
+      "url": null,
+      "references": [],
+      "runtime_url_references": [],
+      "decision": "remove_backed_up_nonpublic_unreferenced"
+    },
+    {
+      "path": "portada-facebook-v4.jpg",
+      "bytes": 90657,
+      "sha256": "c32f2765fdbd3cd63272b0ef968da74c7e08591c4462cda69a0a7b27deb82171",
+      "url": null,
+      "references": [],
+      "runtime_url_references": [],
+      "decision": "remove_backed_up_nonpublic_unreferenced"
+    },
+    {
+      "path": "portada-facebook-v5.jpg",
+      "bytes": 88357,
+      "sha256": "b085d0082ced9a16e847e7fd49e7c3de3e5fde6b01b7666977602f829b4484bb",
+      "url": null,
+      "references": [],
+      "runtime_url_references": [],
+      "decision": "remove_backed_up_nonpublic_unreferenced"
+    },
+    {
+      "path": "portada-facebook.jpg",
+      "bytes": 486681,
+      "sha256": "f838f3a7f32af33902fed7094fa0a874af6669ad9c353a0c7c29d9acda30706a",
+      "url": null,
+      "references": [],
+      "runtime_url_references": [],
+      "decision": "remove_backed_up_nonpublic_unreferenced"
+    },
+    {
+      "path": "public/20190924_133044.jpg",
+      "bytes": 2647508,
+      "sha256": "d926d95428d03db33c747dc82e2111638df791f22b232b8fbf8402c51a205fd6",
+      "url": "/20190924_133044.jpg",
+      "references": [],
+      "runtime_url_references": [],
+      "decision": "keep_public_link_uncertainty"
+    },
+    {
+      "path": "public/20210701_143814.jpg",
+      "bytes": 3247009,
+      "sha256": "d1378196f432bd0233dfcd0de7d85df272059a65df2ada617cc72e9d2cb9c6d9",
+      "url": "/20210701_143814.jpg",
+      "references": [],
+      "runtime_url_references": [],
+      "decision": "keep_public_link_uncertainty"
+    },
+    {
+      "path": "public/20220411_175138.jpg",
+      "bytes": 4619322,
+      "sha256": "8bf5a35e5c506b69f726724020f515293f0f6cc6023599000688243320b0b3e3",
+      "url": "/20220411_175138.jpg",
+      "references": [],
+      "runtime_url_references": [],
+      "decision": "keep_public_link_uncertainty"
+    },
+    {
+      "path": "public/20220411_183554.jpg",
+      "bytes": 5046021,
+      "sha256": "f3920fb01bd5de7a82c3103afe9359d2e03571ba40a9e0c4bb0628921d837c3d",
+      "url": "/20220411_183554.jpg",
+      "references": [],
+      "runtime_url_references": [],
+      "decision": "keep_public_link_uncertainty"
+    },
+    {
+      "path": "public/20221003_111918.jpg",
+      "bytes": 5269349,
+      "sha256": "abc20f1a267c178a2354f3fef145457d11d702cccd90bc415695d6c5768f4a4e",
+      "url": "/20221003_111918.jpg",
+      "references": [],
+      "runtime_url_references": [],
+      "decision": "keep_public_link_uncertainty"
+    },
+    {
+      "path": "public/20230322_122026.jpg",
+      "bytes": 5075821,
+      "sha256": "042ee6cde11408690d93392184243b25fe73d256e8e929e9e9be8907863c3153",
+      "url": "/20230322_122026.jpg",
+      "references": [],
+      "runtime_url_references": [],
+      "decision": "keep_public_link_uncertainty"
+    },
+    {
+      "path": "public/20230322_122052.jpg",
+      "bytes": 4887133,
+      "sha256": "53d74ae35f15d197c0aec6fc958af9e96c61c2a5fece40941f538ba47c4a01d9",
+      "url": "/20230322_122052.jpg",
+      "references": [
+        "docs/covers-2-review.md",
+        "lib/gallery.ts"
+      ],
+      "runtime_url_references": [],
+      "decision": "keep_public_link_uncertainty"
+    },
+    {
+      "path": "public/20230322_122127.jpg",
+      "bytes": 4743437,
+      "sha256": "c056bd12bc290fee12bb6263aa9f5daff008e2f8abf918ee83c7094448e6cd70",
+      "url": "/20230322_122127.jpg",
+      "references": [],
+      "runtime_url_references": [],
+      "decision": "keep_public_link_uncertainty"
+    },
+    {
+      "path": "public/20230728_174318.jpg",
+      "bytes": 5538503,
+      "sha256": "bf84294e7064a86f925b337c5bb8f07719da3dcf3805b6a4dce087851079ec89",
+      "url": "/20230728_174318.jpg",
+      "references": [],
+      "runtime_url_references": [],
+      "decision": "keep_public_link_uncertainty"
+    },
+    {
+      "path": "public/20230728_174754.jpg",
+      "bytes": 4730984,
+      "sha256": "111dea32ae5fe176e79aff20d778e6128fcab49c52041221290936e547b1d4cd",
+      "url": "/20230728_174754.jpg",
+      "references": [],
+      "runtime_url_references": [],
+      "decision": "keep_public_link_uncertainty"
+    },
+    {
+      "path": "public/20240110_114550.jpg",
+      "bytes": 6127374,
+      "sha256": "bedc3e7f6ed677a5769832ef70f50a0734812ff31b7c2930c38322b09f3c737b",
+      "url": "/20240110_114550.jpg",
+      "references": [
+        "docs/covers-2-review.md",
+        "lib/gallery.ts"
+      ],
+      "runtime_url_references": [],
+      "decision": "keep_public_link_uncertainty"
+    },
+    {
+      "path": "public/20240110_114820.jpg",
+      "bytes": 6500759,
+      "sha256": "e22600be9df342af7a2b9a6a72ae8fc875b4d4a597b957c171e4cb2c049533fa",
+      "url": "/20240110_114820.jpg",
+      "references": [],
+      "runtime_url_references": [],
+      "decision": "keep_public_link_uncertainty"
+    },
+    {
+      "path": "public/20240122_114501.jpg",
+      "bytes": 4443502,
+      "sha256": "b059f69b7890b1426143a605ae0993ef0d77744e95cbaaa36ac3ac60c02ff4f7",
+      "url": "/20240122_114501.jpg",
+      "references": [],
+      "runtime_url_references": [],
+      "decision": "keep_public_link_uncertainty"
+    },
+    {
+      "path": "public/20240122_114528.jpg",
+      "bytes": 4647422,
+      "sha256": "3a892b28259b23959f0378f63b0992308483a8f7a70da63366701777c2686a20",
+      "url": "/20240122_114528.jpg",
+      "references": [
+        "docs/covers-2-review.md",
+        "lib/gallery.ts"
+      ],
+      "runtime_url_references": [],
+      "decision": "keep_public_link_uncertainty"
+    },
+    {
+      "path": "public/20240122_114533.jpg",
+      "bytes": 5145014,
+      "sha256": "8c6210d1d576392ecb0500ed7f01138b37b6618a5981b2ca259dcfbce11abf83",
+      "url": "/20240122_114533.jpg",
+      "references": [],
+      "runtime_url_references": [],
+      "decision": "keep_public_link_uncertainty"
+    },
+    {
+      "path": "public/20240122_114723.jpg",
+      "bytes": 4621364,
+      "sha256": "5a0f0f1f922536a5671665b457e80e8e1d86c1933657894e984f1fcf947f3635",
+      "url": "/20240122_114723.jpg",
+      "references": [],
+      "runtime_url_references": [],
+      "decision": "keep_public_link_uncertainty"
+    },
+    {
+      "path": "public/20240605_124154.jpg",
+      "bytes": 4307674,
+      "sha256": "718a6ead6da420f281d7e25de06e4c55aee59b7ff10656cce030d443c5550d9d",
+      "url": "/20240605_124154.jpg",
+      "references": [
+        "docs/covers-2-review.md",
+        "lib/gallery.ts"
+      ],
+      "runtime_url_references": [],
+      "decision": "keep_public_link_uncertainty"
+    },
+    {
+      "path": "public/20240605_124219.jpg",
+      "bytes": 5237580,
+      "sha256": "f770090cb96f3296119d96f453ccd3d7144a5b0fe2a79c11e14b05006ee9f71a",
+      "url": "/20240605_124219.jpg",
+      "references": [],
+      "runtime_url_references": [],
+      "decision": "keep_public_link_uncertainty"
+    },
+    {
+      "path": "public/20240605_124229.jpg",
+      "bytes": 5080443,
+      "sha256": "9ae784004fac69b3257e97aa5519839b40a937b880983f12b98fe330b937d834",
+      "url": "/20240605_124229.jpg",
+      "references": [],
+      "runtime_url_references": [],
+      "decision": "keep_public_link_uncertainty"
+    },
+    {
+      "path": "public/IMG-20220518-WA0018.jpg",
+      "bytes": 285755,
+      "sha256": "b1a78b50ce11d1d610369695434d7fdc1659faa9a7440a041022dc01c73345ac",
+      "url": "/IMG-20220518-WA0018.jpg",
+      "references": [],
+      "runtime_url_references": [],
+      "decision": "keep_public_link_uncertainty"
+    },
+    {
+      "path": "public/IMG-20220518-WA0019.jpg",
+      "bytes": 176073,
+      "sha256": "92d9a8add0ab31362c1722c6a3feb46dc055c371d30941a741c690a53dfb376d",
+      "url": "/IMG-20220518-WA0019.jpg",
+      "references": [],
+      "runtime_url_references": [],
+      "decision": "keep_public_link_uncertainty"
+    },
+    {
+      "path": "public/IMG-20220811-WA0026.jpg",
+      "bytes": 227251,
+      "sha256": "1803bb6cf55cf7c402fa072e8bceac8f0094bc4a333912ab94bccaadc014a1d5",
+      "url": "/IMG-20220811-WA0026.jpg",
+      "references": [],
+      "runtime_url_references": [],
+      "decision": "keep_public_link_uncertainty"
+    },
+    {
+      "path": "public/IMG-20220811-WA0027.jpg",
+      "bytes": 225139,
+      "sha256": "cd18e27eb6e06095d8a75fc2a3c277a4fe1df3dbcd2101e415f48f97523a28b2",
+      "url": "/IMG-20220811-WA0027.jpg",
+      "references": [],
+      "runtime_url_references": [],
+      "decision": "keep_public_link_uncertainty"
+    },
+    {
+      "path": "public/IMG-20220811-WA0033.jpg",
+      "bytes": 239571,
+      "sha256": "ffe7f04211713707c59293c59954cd36eb4a21782e08cc281815271a54a54581",
+      "url": "/IMG-20220811-WA0033.jpg",
+      "references": [],
+      "runtime_url_references": [],
+      "decision": "keep_public_link_uncertainty"
+    },
+    {
+      "path": "public/IMG-20221221-WA0047.jpg",
+      "bytes": 214779,
+      "sha256": "d163430d728bf7737913c0e78dedb2f32cb6a4d79e6165af5b16954d43fd1a30",
+      "url": "/IMG-20221221-WA0047.jpg",
+      "references": [],
+      "runtime_url_references": [],
+      "decision": "keep_public_link_uncertainty"
+    },
+    {
+      "path": "public/IMG-20231031-WA0079.jpg",
+      "bytes": 279238,
+      "sha256": "b9e9925efff06a8fb5d1f75f71412710badb10569bbd818763e8a93aec315f4d",
+      "url": "/IMG-20231031-WA0079.jpg",
+      "references": [],
+      "runtime_url_references": [],
+      "decision": "keep_public_link_uncertainty"
+    },
+    {
+      "path": "public/IMG_7433.jpeg",
+      "bytes": 4804341,
+      "sha256": "ed696dda4fe460de13cb69d0a3a380358a161113903f6fe7f093314089d757fc",
+      "url": "/IMG_7433.jpeg",
+      "references": [],
+      "runtime_url_references": [],
+      "decision": "keep_public_link_uncertainty"
+    },
+    {
+      "path": "public/Logo Covers.jpeg",
+      "bytes": 25733,
+      "sha256": "fb20d01955ca8c3745dd6886ef05a9cc2383d78e51331b2a437297959e9292e2",
+      "url": "/Logo Covers.jpeg",
+      "references": [],
+      "runtime_url_references": [],
+      "decision": "keep_public_link_uncertainty"
+    },
+    {
+      "path": "public/Seguridad 1.jpg",
+      "bytes": 114787,
+      "sha256": "ca9b6b3b5047e619a7854b55a76f828bc221895c6c491e8aad132c68f6f95b8c",
+      "url": "/Seguridad 1.jpg",
+      "references": [],
+      "runtime_url_references": [],
+      "decision": "keep_public_link_uncertainty"
+    },
+    {
+      "path": "public/Seguridad 2.jpg",
+      "bytes": 105423,
+      "sha256": "cf4c2e20c571d7e4b928e97ae68d21edd143e4134b62d92844203ae07a3e830d",
+      "url": "/Seguridad 2.jpg",
+      "references": [],
+      "runtime_url_references": [],
+      "decision": "keep_public_link_uncertainty"
+    },
+    {
+      "path": "public/Seguridad 3.jpg",
+      "bytes": 184935,
+      "sha256": "097b96ba62d7e55ac9a589bf168209b65f2415c901709946071b7786ac08d955",
+      "url": "/Seguridad 3.jpg",
+      "references": [],
+      "runtime_url_references": [],
+      "decision": "keep_public_link_uncertainty"
+    },
+    {
+      "path": "public/Seguridad 4.jpg",
+      "bytes": 234233,
+      "sha256": "237307cf4ba960b7f4efb8cafaecf0924be4adf7579ce6a0faef2e311bff7951",
+      "url": "/Seguridad 4.jpg",
+      "references": [],
+      "runtime_url_references": [],
+      "decision": "keep_public_link_uncertainty"
+    },
+    {
+      "path": "public/Seguridad 5.jpg",
+      "bytes": 205979,
+      "sha256": "373fe7679cd13ef891b485c58dc8133ca83cfdfd4a3c3fe69f1194b1f22d3886",
+      "url": "/Seguridad 5.jpg",
+      "references": [],
+      "runtime_url_references": [],
+      "decision": "keep_public_link_uncertainty"
+    },
+    {
+      "path": "public/Seguridad 6.jpg",
+      "bytes": 368077,
+      "sha256": "c7a1842634753a663b8ec2e1354ff2622a4381f14978f793cbed743122045cb1",
+      "url": "/Seguridad 6.jpg",
+      "references": [],
+      "runtime_url_references": [],
+      "decision": "keep_public_link_uncertainty"
+    },
+    {
+      "path": "public/Seguridad 7.jpg",
+      "bytes": 256384,
+      "sha256": "8e26b7a93f0cc0ffc622e7a8bfa2c54d9a8218622c02cb97cc9d91ebf5a6ee39",
+      "url": "/Seguridad 7.jpg",
+      "references": [],
+      "runtime_url_references": [],
+      "decision": "keep_public_link_uncertainty"
+    },
+    {
+      "path": "public/Seguridad.jpg",
+      "bytes": 190228,
+      "sha256": "86104aa7e27ea91b87ba053d50f198cde21a45384cddd3fe70d844f002d9615b",
+      "url": "/Seguridad.jpg",
+      "references": [],
+      "runtime_url_references": [],
+      "decision": "keep_public_link_uncertainty"
+    },
+    {
+      "path": "public/covers_icon.png",
+      "bytes": 13489,
+      "sha256": "934b722192f6b027d2bc90b38e9882661d1407a2c7a54251d071edcd98313032",
+      "url": "/covers_icon.png",
+      "references": [],
+      "runtime_url_references": [],
+      "decision": "keep_public_link_uncertainty"
+    },
+    {
+      "path": "public/hero-1.jpg",
+      "bytes": 285755,
+      "sha256": "b1a78b50ce11d1d610369695434d7fdc1659faa9a7440a041022dc01c73345ac",
+      "url": "/hero-1.jpg",
+      "references": [
+        "docs/covers-2-review.md",
+        "lib/gallery.ts"
+      ],
+      "runtime_url_references": [],
+      "decision": "keep_public_link_uncertainty"
+    },
+    {
+      "path": "public/hero-2.jpg",
+      "bytes": 176073,
+      "sha256": "92d9a8add0ab31362c1722c6a3feb46dc055c371d30941a741c690a53dfb376d",
+      "url": "/hero-2.jpg",
+      "references": [],
+      "runtime_url_references": [],
+      "decision": "keep_public_link_uncertainty"
+    },
+    {
+      "path": "public/hero-3.jpg",
+      "bytes": 4804341,
+      "sha256": "ed696dda4fe460de13cb69d0a3a380358a161113903f6fe7f093314089d757fc",
+      "url": "/hero-3.jpg",
+      "references": [],
+      "runtime_url_references": [],
+      "decision": "keep_public_link_uncertainty"
+    },
+    {
+      "path": "public/hero-4.jpg",
+      "bytes": 239571,
+      "sha256": "ffe7f04211713707c59293c59954cd36eb4a21782e08cc281815271a54a54581",
+      "url": "/hero-4.jpg",
+      "references": [
+        "docs/covers-2-review.md",
+        "lib/gallery.ts"
+      ],
+      "runtime_url_references": [],
+      "decision": "keep_public_link_uncertainty"
+    },
+    {
+      "path": "public/hero-5.jpg",
+      "bytes": 5075821,
+      "sha256": "042ee6cde11408690d93392184243b25fe73d256e8e929e9e9be8907863c3153",
+      "url": "/hero-5.jpg",
+      "references": [
+        "docs/covers-2-review.md",
+        "lib/gallery.ts"
+      ],
+      "runtime_url_references": [],
+      "decision": "keep_public_link_uncertainty"
+    },
+    {
+      "path": "public/hero-6.jpg",
+      "bytes": 227251,
+      "sha256": "1803bb6cf55cf7c402fa072e8bceac8f0094bc4a333912ab94bccaadc014a1d5",
+      "url": "/hero-6.jpg",
+      "references": [
+        "docs/covers-2-review.md",
+        "lib/gallery.ts"
+      ],
+      "runtime_url_references": [],
+      "decision": "keep_public_link_uncertainty"
+    },
+    {
+      "path": "public/images/logo.webp",
+      "bytes": 5550,
+      "sha256": "6127f29498e227d1aebb08334bea679759e614923e30c62bd725d1b6bf366f9e",
+      "url": "/images/logo.webp",
+      "references": [
+        "app/page.tsx",
+        "components/Footer.tsx",
+        "components/Nav.tsx",
+        "docs/covers-2-review.md"
+      ],
+      "runtime_url_references": [
+        "app/page.tsx",
+        "components/Footer.tsx",
+        "components/Nav.tsx"
+      ],
+      "decision": "keep_current"
+    },
+    {
+      "path": "public/images/safety-cover.webp",
+      "bytes": 69336,
+      "sha256": "087a9507f3c43dd858ec40e815c08ff52938d6d53c6e3aa65fd505c6e1943427",
+      "url": "/images/safety-cover.webp",
+      "references": [
+        "components/SafetyCover.tsx",
+        "docs/covers-2-review.md"
+      ],
+      "runtime_url_references": [
+        "components/SafetyCover.tsx"
+      ],
+      "decision": "keep_current"
+    },
+    {
+      "path": "public/images/share-cover.jpg",
+      "bytes": 155845,
+      "sha256": "3bdeffce52fe45bf7e461535ba9fc53fdfe8d216c349d71889719e07e034292d",
+      "url": "/images/share-cover.jpg",
+      "references": [
+        "app/page.tsx",
+        "docs/covers-2-review.md"
+      ],
+      "runtime_url_references": [
+        "app/page.tsx"
+      ],
+      "decision": "keep_current"
+    },
+    {
+      "path": "public/images/thermal-curves.webp",
+      "bytes": 155758,
+      "sha256": "47b1803a18140586b247b607a10f049c82fd043c725b343bffbf02bc665545fb",
+      "url": "/images/thermal-curves.webp",
+      "references": [
+        "docs/covers-2-review.md",
+        "lib/gallery.ts"
+      ],
+      "runtime_url_references": [
+        "lib/gallery.ts"
+      ],
+      "decision": "keep_current"
+    },
+    {
+      "path": "public/images/thermal-garden.webp",
+      "bytes": 223704,
+      "sha256": "0742c43c866f6e964cd2f6929f2123705b0ac552ffd5b43818dd4cd0001c5848",
+      "url": "/images/thermal-garden.webp",
+      "references": [
+        "components/FeatureList.tsx",
+        "docs/covers-2-review.md",
+        "lib/gallery.ts"
+      ],
+      "runtime_url_references": [
+        "components/FeatureList.tsx",
+        "lib/gallery.ts"
+      ],
+      "decision": "keep_current"
+    },
+    {
+      "path": "public/images/thermal-hero.webp",
+      "bytes": 172114,
+      "sha256": "b454afce183977dbfd0677f87464ddc599c6bf9f0b19d89b33e0bccddfa1a5de",
+      "url": "/images/thermal-hero.webp",
+      "references": [
+        "app/page.tsx",
+        "components/Hero.tsx",
+        "docs/covers-2-review.md",
+        "lib/gallery.ts"
+      ],
+      "runtime_url_references": [
+        "app/page.tsx",
+        "components/Hero.tsx",
+        "lib/gallery.ts"
+      ],
+      "decision": "keep_current"
+    },
+    {
+      "path": "public/images/thermal-indoor.webp",
+      "bytes": 188616,
+      "sha256": "1e4abeb1b6fbbcdb65f78c8eb00724f5efe24cdf051fcd8da6a632e70c7566a1",
+      "url": "/images/thermal-indoor.webp",
+      "references": [
+        "docs/covers-2-review.md",
+        "lib/gallery.ts"
+      ],
+      "runtime_url_references": [
+        "lib/gallery.ts"
+      ],
+      "decision": "keep_current"
+    },
+    {
+      "path": "public/images/thermal-long.webp",
+      "bytes": 138138,
+      "sha256": "f09c827c367f2459e9806ad182046c6f47be80e4988836bb113a7baf35f1fa9d",
+      "url": "/images/thermal-long.webp",
+      "references": [
+        "docs/covers-2-review.md",
+        "lib/gallery.ts"
+      ],
+      "runtime_url_references": [
+        "lib/gallery.ts"
+      ],
+      "decision": "keep_current"
+    },
+    {
+      "path": "public/images/thermal-roller.webp",
+      "bytes": 320590,
+      "sha256": "8b3920a971ee50481dbba2de640e56d429bb29041f5ceba5cdabe5687f4d1736",
+      "url": "/images/thermal-roller.webp",
+      "references": [
+        "docs/covers-2-review.md",
+        "lib/gallery.ts"
+      ],
+      "runtime_url_references": [
+        "lib/gallery.ts"
+      ],
+      "decision": "keep_current"
+    },
+    {
+      "path": "public/images/thermal-round.webp",
+      "bytes": 219982,
+      "sha256": "ecf33e1bad9b5d48ecf6fbe823842d9244e9e858eee4d8695da57f30ef43e5d1",
+      "url": "/images/thermal-round.webp",
+      "references": [
+        "docs/covers-2-review.md",
+        "lib/gallery.ts"
+      ],
+      "runtime_url_references": [
+        "lib/gallery.ts"
+      ],
+      "decision": "keep_current"
+    },
+    {
+      "path": "public/images/thermal-terrace.webp",
+      "bytes": 125040,
+      "sha256": "cd3a8d71cf014baa0315c96ad42e1a698825aa7a55ed243e50c431fd6b92c217",
+      "url": "/images/thermal-terrace.webp",
+      "references": [
+        "docs/covers-2-review.md",
+        "lib/gallery.ts"
+      ],
+      "runtime_url_references": [
+        "lib/gallery.ts"
+      ],
+      "decision": "keep_current"
+    },
+    {
+      "path": "public/logo-covers.jpeg",
+      "bytes": 25733,
+      "sha256": "fb20d01955ca8c3745dd6886ef05a9cc2383d78e51331b2a437297959e9292e2",
+      "url": "/logo-covers.jpeg",
+      "references": [
+        "docs/covers-2-review.md"
+      ],
+      "runtime_url_references": [],
+      "decision": "keep_public_link_uncertainty"
+    },
+    {
+      "path": "public/seguridad-1.jpg",
+      "bytes": 114787,
+      "sha256": "ca9b6b3b5047e619a7854b55a76f828bc221895c6c491e8aad132c68f6f95b8c",
+      "url": "/seguridad-1.jpg",
+      "references": [
+        "docs/covers-2-review.md"
+      ],
+      "runtime_url_references": [],
+      "decision": "keep_public_link_uncertainty"
+    },
+    {
+      "path": "public/seguridad-2.jpg",
+      "bytes": 105423,
+      "sha256": "cf4c2e20c571d7e4b928e97ae68d21edd143e4134b62d92844203ae07a3e830d",
+      "url": "/seguridad-2.jpg",
+      "references": [],
+      "runtime_url_references": [],
+      "decision": "keep_public_link_uncertainty"
+    },
+    {
+      "path": "public/seguridad-3.jpg",
+      "bytes": 184935,
+      "sha256": "097b96ba62d7e55ac9a589bf168209b65f2415c901709946071b7786ac08d955",
+      "url": "/seguridad-3.jpg",
+      "references": [],
+      "runtime_url_references": [],
+      "decision": "keep_public_link_uncertainty"
+    },
+    {
+      "path": "public/seguridad-4.jpg",
+      "bytes": 234233,
+      "sha256": "237307cf4ba960b7f4efb8cafaecf0924be4adf7579ce6a0faef2e311bff7951",
+      "url": "/seguridad-4.jpg",
+      "references": [],
+      "runtime_url_references": [],
+      "decision": "keep_public_link_uncertainty"
+    },
+    {
+      "path": "public/seguridad-5.jpg",
+      "bytes": 205979,
+      "sha256": "373fe7679cd13ef891b485c58dc8133ca83cfdfd4a3c3fe69f1194b1f22d3886",
+      "url": "/seguridad-5.jpg",
+      "references": [],
+      "runtime_url_references": [],
+      "decision": "keep_public_link_uncertainty"
+    },
+    {
+      "path": "public/seguridad-6.jpg",
+      "bytes": 368077,
+      "sha256": "c7a1842634753a663b8ec2e1354ff2622a4381f14978f793cbed743122045cb1",
+      "url": "/seguridad-6.jpg",
+      "references": [],
+      "runtime_url_references": [],
+      "decision": "keep_public_link_uncertainty"
+    },
+    {
+      "path": "public/seguridad-7.jpg",
+      "bytes": 256384,
+      "sha256": "8e26b7a93f0cc0ffc622e7a8bfa2c54d9a8218622c02cb97cc9d91ebf5a6ee39",
+      "url": "/seguridad-7.jpg",
+      "references": [],
+      "runtime_url_references": [],
+      "decision": "keep_public_link_uncertainty"
+    }
+  ],
+  "duplicate_groups": [
+    {
+      "sha256": "934b722192f6b027d2bc90b38e9882661d1407a2c7a54251d071edcd98313032",
+      "paths": [
+        "app/icon.png",
+        "public/covers_icon.png"
+      ]
+    },
+    {
+      "sha256": "042ee6cde11408690d93392184243b25fe73d256e8e929e9e9be8907863c3153",
+      "paths": [
+        "public/20230322_122026.jpg",
+        "public/hero-5.jpg"
+      ]
+    },
+    {
+      "sha256": "b1a78b50ce11d1d610369695434d7fdc1659faa9a7440a041022dc01c73345ac",
+      "paths": [
+        "public/IMG-20220518-WA0018.jpg",
+        "public/hero-1.jpg"
+      ]
+    },
+    {
+      "sha256": "92d9a8add0ab31362c1722c6a3feb46dc055c371d30941a741c690a53dfb376d",
+      "paths": [
+        "public/IMG-20220518-WA0019.jpg",
+        "public/hero-2.jpg"
+      ]
+    },
+    {
+      "sha256": "1803bb6cf55cf7c402fa072e8bceac8f0094bc4a333912ab94bccaadc014a1d5",
+      "paths": [
+        "public/IMG-20220811-WA0026.jpg",
+        "public/hero-6.jpg"
+      ]
+    },
+    {
+      "sha256": "ffe7f04211713707c59293c59954cd36eb4a21782e08cc281815271a54a54581",
+      "paths": [
+        "public/IMG-20220811-WA0033.jpg",
+        "public/hero-4.jpg"
+      ]
+    },
+    {
+      "sha256": "ed696dda4fe460de13cb69d0a3a380358a161113903f6fe7f093314089d757fc",
+      "paths": [
+        "public/IMG_7433.jpeg",
+        "public/hero-3.jpg"
+      ]
+    },
+    {
+      "sha256": "fb20d01955ca8c3745dd6886ef05a9cc2383d78e51331b2a437297959e9292e2",
+      "paths": [
+        "public/Logo Covers.jpeg",
+        "public/logo-covers.jpeg"
+      ]
+    },
+    {
+      "sha256": "ca9b6b3b5047e619a7854b55a76f828bc221895c6c491e8aad132c68f6f95b8c",
+      "paths": [
+        "public/Seguridad 1.jpg",
+        "public/seguridad-1.jpg"
+      ]
+    },
+    {
+      "sha256": "cf4c2e20c571d7e4b928e97ae68d21edd143e4134b62d92844203ae07a3e830d",
+      "paths": [
+        "public/Seguridad 2.jpg",
+        "public/seguridad-2.jpg"
+      ]
+    },
+    {
+      "sha256": "097b96ba62d7e55ac9a589bf168209b65f2415c901709946071b7786ac08d955",
+      "paths": [
+        "public/Seguridad 3.jpg",
+        "public/seguridad-3.jpg"
+      ]
+    },
+    {
+      "sha256": "237307cf4ba960b7f4efb8cafaecf0924be4adf7579ce6a0faef2e311bff7951",
+      "paths": [
+        "public/Seguridad 4.jpg",
+        "public/seguridad-4.jpg"
+      ]
+    },
+    {
+      "sha256": "373fe7679cd13ef891b485c58dc8133ca83cfdfd4a3c3fe69f1194b1f22d3886",
+      "paths": [
+        "public/Seguridad 5.jpg",
+        "public/seguridad-5.jpg"
+      ]
+    },
+    {
+      "sha256": "c7a1842634753a663b8ec2e1354ff2622a4381f14978f793cbed743122045cb1",
+      "paths": [
+        "public/Seguridad 6.jpg",
+        "public/seguridad-6.jpg"
+      ]
+    },
+    {
+      "sha256": "8e26b7a93f0cc0ffc622e7a8bfa2c54d9a8218622c02cb97cc9d91ebf5a6ee39",
+      "paths": [
+        "public/Seguridad 7.jpg",
+        "public/seguridad-7.jpg"
+      ]
+    }
+  ]
+}
