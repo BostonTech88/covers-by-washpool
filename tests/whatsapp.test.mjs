@@ -25,7 +25,7 @@ test("one destination, optional message and lossless encoding of customer text",
   const url = new URL(buildWhatsAppUrl(message));
   assert.equal(url.origin, "https://wa.me");
   assert.equal(url.pathname, "/" + WHATSAPP_NUMBER);
-  assert.equal(WHATSAPP_NUMBER, "525548919773");
+  assert.equal(WHATSAPP_NUMBER, "524424375325");
   assert.equal(WHATSAPP_DISPLAY, "+" + WHATSAPP_NUMBER);
   assert.equal(url.searchParams.get("text"), message);
   assert.equal([...url.searchParams].length, 1);

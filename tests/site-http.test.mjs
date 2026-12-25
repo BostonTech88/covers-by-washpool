@@ -120,7 +120,7 @@ test("production HTML, SEO, internal links, images and retired email endpoint", 
     );
     assert.ok(links.length >= 6);
     for (const url of links)
-      assert.equal(new URL(url).pathname, "/525548919773");
+      assert.equal(new URL(url).pathname, "/524424375325");
     for (const path of ["/sitemap.xml", "/robots.txt"]) {
       const response = await fetch(base + path);
       assert.equal(response.status, 200);
