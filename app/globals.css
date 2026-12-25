@@ -1259,3 +1259,35 @@ p {
     transition: none !important;
   }
 }
+
+/* Contact control only; existing section layouts remain unchanged. */
+.floating-whatsapp {
+  position: fixed;
+  right: max(16px, env(safe-area-inset-right));
+  bottom: max(16px, env(safe-area-inset-bottom));
+  width: 56px;
+  height: 56px;
+  z-index: 40;
+}
+.floating-whatsapp-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  color: #fff;
+  background: var(--teal);
+  border: 2px solid #fff;
+  box-shadow: 0 4px 16px rgb(19 49 76 / 20%);
+}
+.floating-whatsapp-link:hover { background: var(--navy); }
+.floating-whatsapp-link:focus-visible { outline: 3px solid var(--navy); outline-offset: 3px; }
+.floating-whatsapp-label {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}

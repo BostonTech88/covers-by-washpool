@@ -9,6 +9,7 @@ import Gallery from "@/components/Gallery";
 import FAQ from "@/components/FAQ";
 import CTA from "@/components/CTA";
 import SafetyCover from "@/components/SafetyCover";
+import FloatingWhatsApp from "@/components/FloatingWhatsApp";
 import Footer from "@/components/Footer";
 
 const title = "Cubiertas térmicas para albercas a medida | Covers by Washpool";
@@ -92,6 +93,7 @@ export default function Home() {
         <SafetyCover />
       </main>
       <Footer />
+      <FloatingWhatsApp />
     </>
   );
 }
