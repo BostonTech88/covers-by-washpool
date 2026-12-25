@@ -177,3 +177,16 @@ test("WhatsApp DOM destinations never embed messages and Meta is absent while pa
   assert.doesNotMatch(layout, /facebook|fbq|<noscript/);
   assert.doesNotMatch(source("../lib/analytics.ts"), /window\.fbq/);
 });
+
+
+const { contactTop } = await load(source("../lib/floating-contact.ts"));
+test("floating contact avoids controls without moving page content", () => {
+  const button = { top: 700, bottom: 756, left: 318, right: 374 };
+  assert.equal(contactTop(button, [], 0), 700);
+  assert.equal(contactTop(button, [{ top: 680, bottom: 740, left: 20, right: 370 }], 0), 616);
+  assert.equal(contactTop(button, [{ top: 680, bottom: 740, left: 20, right: 300 }], 0), 700);
+  assert.equal(contactTop(button, [
+    { top: 680, bottom: 740, left: 20, right: 370 },
+    { top: 600, bottom: 660, left: 20, right: 370 },
+  ], 0), 536);
+});

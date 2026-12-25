@@ -106,8 +106,8 @@ test("production HTML, SEO, internal links, images and retired email endpoint", 
     );
     assert.ok(!html.includes("chat.visitoai.com"), "Visito widget removed");
     assert.ok(
-      !html.includes("floating-whatsapp"),
-      "Own floating button removed",
+      html.includes("floating-whatsapp"),
+      "Native floating WhatsApp contact is present",
     );
     assert.doesNotMatch(
       html,

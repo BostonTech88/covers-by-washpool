@@ -41,7 +41,7 @@ export function trackWhatsAppClick(
 ) {
   if (typeof window === "undefined") return;
   const allowedSources = ["hero", "footer", "process", "calculator_help",
-    "calculadora_cotizacion", "safety_direct", "final_cta", "cta_seguridad"];
+    "calculadora_cotizacion", "safety_direct", "final_cta", "cta_seguridad", "floating_contact"];
   if (!allowedSources.includes(source) ||
       !["termica", "seguridad", "general"].includes(productType)) return;
   // Analytics failures must not interrupt the contact flow. No form data is sent.
